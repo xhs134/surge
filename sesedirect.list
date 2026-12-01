@@ -1,10 +1,11 @@
 # NAME: sesedirect
 # AUTHOR: xhs134
-# UPDATED: 2026-12-01
-# DOMAIN-SUFFIX: 3
-# TOTAL: 3
+# UPDATED: 2026-12-02
+# DOMAIN-SUFFIX: 4
+# TOTAL: 4
 
 # CDN 播放源（直连）
 DOMAIN-SUFFIX,1729130453.rsc.cdn77.org
 DOMAIN-SUFFIX,d22i72z1otaemb.cloudfront.net
 DOMAIN-SUFFIX,tx.siyouyun.eu.org
+DOMAIN-SUFFIX,d1m7fg3zu1dkzb.cloudfront.net
