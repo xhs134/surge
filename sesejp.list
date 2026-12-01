@@ -1,9 +1,14 @@
 # NAME: sesejp
 # AUTHOR: xhs134
 # UPDATED: 2026-12-01
-# DOMAIN-SUFFIX: 2
-# TOTAL: 2
+# DOMAIN-SUFFIX: 5
+# TOTAL: 5
 
 # 封面拼接（DMM 限日本 IP）
 DOMAIN-SUFFIX,pics.dmm.co.jp
 DOMAIN-SUFFIX,awsimgsrc.dmm.co.jp
+
+# 播放源（需日本节点）
+DOMAIN-SUFFIX,hsex.icu
+DOMAIN-SUFFIX,hdcdn.store
+DOMAIN-SUFFIX,tengxuny.com
