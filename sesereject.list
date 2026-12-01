@@ -1,0 +1,12 @@
+# NAME: sesereject
+# AUTHOR: xhs134
+# UPDATED: 2026-12-01
+# DOMAIN-SUFFIX: 5
+# TOTAL: 5
+
+# 广告拦截
+DOMAIN-SUFFIX,whitetrafsa.com,REJECT
+DOMAIN-SUFFIX,tscprts.com,REJECT
+DOMAIN-SUFFIX,mayzaent.com,REJECT
+DOMAIN-SUFFIX,hasex.cfd,REJECT
+DOMAIN-SUFFIX,6666ai.top,REJECT
