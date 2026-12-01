@@ -1,9 +1,9 @@
 # NAME: sese
 # AUTHOR: xhs134
 # UPDATED: 2026-12-01
-# DOMAIN-SUFFIX: 28
+# DOMAIN-SUFFIX: 27
 # DOMAIN-KEYWORD: 1
-# TOTAL: 29
+# TOTAL: 28
 
 # 黄果规则
 DOMAIN-SUFFIX,huangguoai.com
@@ -22,7 +22,6 @@ DOMAIN-SUFFIX,tangxinvlog.app
 DOMAIN-SUFFIX,t.5gcdn.xyz
 DOMAIN-SUFFIX,d22i72z1otaemb.cloudfront.net
 DOMAIN-SUFFIX,51cg1.com
-DOMAIN-SUFFIX,mokelai.com
 DOMAIN-SUFFIX,hddj.tv
 DOMAIN-SUFFIX,youzidj.com
 DOMAIN-KEYWORD,bilio
