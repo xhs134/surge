@@ -1,10 +1,9 @@
 # NAME: shortdrama
 # AUTHOR: xhs134
-# UPDATED: 2026-11-16
+# UPDATED: 2026-12-05
 # DOMAIN: 2
 # DOMAIN-SUFFIX: 29
-# GEOIP: 1
-# TOTAL: 32
+# TOTAL: 31
 
 # 红果、抖音及弹幕
 DOMAIN-SUFFIX,fqnovel.com
@@ -52,6 +51,3 @@ DOMAIN-SUFFIX,bdstatic.com
 
 # 围观
 DOMAIN-SUFFIX,9ddm.com
-
-# 通用兜底
-GEOIP,CN
