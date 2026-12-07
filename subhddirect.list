@@ -1,0 +1,10 @@
+# NAME: subhddirect
+# AUTHOR: xhs134
+# UPDATED: 2026-12-07
+# DOMAIN-SUFFIX: 3
+# TOTAL: 3
+
+# SubHD 字幕站（直连：下载页有人机验证，走代理节点会被拦）
+DOMAIN-SUFFIX,subhd.tv
+DOMAIN-SUFFIX,subhd.one
+DOMAIN-SUFFIX,subhd.me
