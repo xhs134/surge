@@ -1,8 +1,8 @@
 # NAME: sesejp
 # AUTHOR: xhs134
-# UPDATED: 2026-12-02
-# DOMAIN-SUFFIX: 6
-# TOTAL: 6
+# UPDATED: 2026-12-07
+# DOMAIN-SUFFIX: 7
+# TOTAL: 7
 
 # 封面拼接（DMM 限日本 IP）
 DOMAIN-SUFFIX,pics.dmm.co.jp
@@ -13,3 +13,4 @@ DOMAIN-SUFFIX,hsex.icu
 DOMAIN-SUFFIX,hdcdn.store
 DOMAIN-SUFFIX,tengxuny.com
 DOMAIN-SUFFIX,twihub.link
+DOMAIN-SUFFIX,twimg.com
