@@ -1,8 +1,8 @@
 # NAME: 91short
 # AUTHOR: xhs134
-# UPDATED: 2026-12-07
-# DOMAIN: 10
-# TOTAL: 10
+# UPDATED: 2026-12-08
+# DOMAIN: 11
+# TOTAL: 11
 
 # 91short 分流规则
 DOMAIN,cn8.91short.com
@@ -15,3 +15,4 @@ DOMAIN,play.dd.bcdfga.com
 DOMAIN,cc.xn--zoomm.com
 DOMAIN,image.zhihuishu.com
 DOMAIN,img.ee.frcfwb.cn
+DOMAIN,p3-tt.byteimg.com
