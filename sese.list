@@ -1,9 +1,9 @@
 # NAME: sese
 # AUTHOR: xhs134
 # UPDATED: 2026-12-10
-# DOMAIN-SUFFIX: 77
+# DOMAIN-SUFFIX: 78
 # DOMAIN-KEYWORD: 3
-# TOTAL: 80
+# TOTAL: 81
 
 # 黄果规则
 DOMAIN-SUFFIX,huangguoai.com
@@ -88,6 +88,7 @@ DOMAIN-SUFFIX,vclaapp.sbs
 # JavDB核心
 DOMAIN-SUFFIX,jdforrepam.com
 DOMAIN-SUFFIX,c0.jdbstatic.com
+DOMAIN-SUFFIX,javfree.me
 DOMAIN-SUFFIX,tp.spfcas.com
 DOMAIN-SUFFIX,th91jx.xyz
 
