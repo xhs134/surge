@@ -1,0 +1,14 @@
+#!name=封面解密
+#!desc=Rex 模块封面直连：加密封面在本地解密（黄果/51吃瓜/每日大赛/探花 AES-CBC、91短视频 AES-ECB、逼哩 XOR），jdbstatic 图床经 weserv 代理取图。使用方法：装好本插件后，把各 Rex 模块设置里的「封面中转地址」清空，封面即直连显示，不再依赖 Cloudflare 中转；中转地址留着也不冲突（走中转的封面不经过本插件）。图床换新域名时需更新本插件的 MITM 名单。
+#!author=xhs134
+#!homepage=https://github.com/xhs134/surge
+
+[Rewrite]
+^https?://([a-z0-9-]+\.jdbstatic\.com/.*) https://images.weserv.nl/?url=$1 302
+
+[Script]
+http-request ^https?://(pic\.[^/]+|[^/]+\.(frcfwb\.cn|ollkqg\.cn|tukqxb\.cn|ksfwni\.cn|lkkwip\.cn)|[^/]*th91jx\.(xyz|com))/ script-path=https://raw.githubusercontent.com/xhs134/surge/main/scripts/cover-decrypt.js, timeout=5, tag=封面Referer
+http-response ^https?://(pic\.[^/]+|[^/]+\.(frcfwb\.cn|ollkqg\.cn|tukqxb\.cn|ksfwni\.cn|lkkwip\.cn))/ script-path=https://raw.githubusercontent.com/xhs134/surge/main/scripts/cover-decrypt.js, requires-body=true, binary-body-mode=true, max-size=4194304, timeout=15, tag=封面解密
+
+[MITM]
+hostname = pic.*.cn, pic.*.com, *.frcfwb.cn, *.ollkqg.cn, *.tukqxb.cn, *.ksfwni.cn, *.lkkwip.cn, *.jdbstatic.com, th91jx.xyz, *.th91jx.xyz, th91jx.com, *.th91jx.com, pic.qnlycc.cn, pic.biacea.cn, pic.mmgbaa.cn, pic.vojggi.cn, pic.elcvgx.com, pic.adjykj.com, pic.gwvoos.com, pic.fisawck.cn, pic.tuafjz.cn, pic.tkzdds.cn, pic.wirqed.cn, pic.drleao.cn
