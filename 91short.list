@@ -1,11 +1,13 @@
 # NAME: 91short
 # AUTHOR: xhs134
-# UPDATED: 2026-12-08
+# UPDATED: 2026-12-15
 # DOMAIN: 11
-# TOTAL: 11
+# DOMAIN-SUFFIX: 1
+# TOTAL: 12
 
 # 91short 分流规则
 DOMAIN,cn8.91short.com
+DOMAIN-SUFFIX,x-91short.com
 DOMAIN,img.dd.frcfwb.cn
 DOMAIN,cdn2.dd.frcfwb.cn
 DOMAIN,ha2.dd.frcfwb.cn
