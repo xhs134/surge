@@ -1,0 +1,9 @@
+#!name=91Porn Cookie 抓取
+#!desc=打开 91Porn 任意页面自动抓取 Cookie 存入持久存储（91porn_cookie）
+#!author=xhs134
+
+[Script]
+91PornCookie = type=http-request, pattern=^https?://[^/]*91porn[^/]*/, script-path=https://raw.githubusercontent.com/xhs134/surge/main/scripts/91porn-cookie.js, requires-body=false
+
+[MITM]
+hostname = %APPEND% *91porn*
