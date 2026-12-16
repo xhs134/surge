@@ -1,9 +1,9 @@
 # NAME: sese
 # AUTHOR: xhs134
-# UPDATED: 2026-12-15
-# DOMAIN-SUFFIX: 80
+# UPDATED: 2026-12-16
+# DOMAIN-SUFFIX: 81
 # DOMAIN-KEYWORD: 3
-# TOTAL: 83
+# TOTAL: 84
 
 # 黄果规则
 DOMAIN-SUFFIX,huangguoai.com
@@ -68,6 +68,7 @@ DOMAIN-SUFFIX,vcsphere.sbs
 DOMAIN-SUFFIX,vcoronado.sbs
 DOMAIN-SUFFIX,vcsotis.sbs
 DOMAIN-SUFFIX,vcriteria.mom
+DOMAIN-SUFFIX,vcriteria.sbs
 DOMAIN-SUFFIX,vcheetah.mom
 DOMAIN-SUFFIX,vcsolaris.mom
 DOMAIN-SUFFIX,vcislqhao.sbs
