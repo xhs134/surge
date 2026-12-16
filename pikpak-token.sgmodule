@@ -1,0 +1,10 @@
+#!name=PikPak refresh_token 抓取
+#!desc=在 PikPak App 退出重新登录时抓取 refresh_token 存入持久存储（pikpak_refresh_token）；手动运行 PikPakTokenView 查看复制。令牌单次轮换，填入模块后别再打开 App/网页端
+#!author=xhs134
+
+[Script]
+PikPakToken = type=http-response, pattern=^https://user\.mypikpak\.(com|net)/v1/auth/(signin|token)(\?|$), script-path=https://raw.githubusercontent.com/xhs134/surge/main/scripts/pikpak-token.js, requires-body=true, max-size=1048576
+PikPakTokenView = type=generic, script-path=https://raw.githubusercontent.com/xhs134/surge/main/scripts/pikpak-token-view.js
+
+[MITM]
+hostname = %APPEND% user.mypikpak.com, user.mypikpak.net
