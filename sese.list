@@ -1,9 +1,9 @@
 # NAME: sese
 # AUTHOR: xhs134
-# UPDATED: 2026-12-18
-# DOMAIN-SUFFIX: 85
+# UPDATED: 2026-12-21
+# DOMAIN-SUFFIX: 86
 # DOMAIN-KEYWORD: 3
-# TOTAL: 88
+# TOTAL: 89
 
 # 黄果规则
 DOMAIN-SUFFIX,huangguoai.com
@@ -85,6 +85,7 @@ DOMAIN-SUFFIX,dabn11.xyz
 
 DOMAIN-SUFFIX,vcdenet9.sbs
 DOMAIN-SUFFIX,vcmarrycdn.top
+DOMAIN-SUFFIX,vcmarrycdn.sbs
 DOMAIN-SUFFIX,vcdenet11.sbs
 DOMAIN-SUFFIX,vcdenet2.top
 DOMAIN-SUFFIX,vcglobal.sbs
