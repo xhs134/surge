@@ -1,9 +1,9 @@
 # NAME: sese
 # AUTHOR: xhs134
 # UPDATED: 2026-12-24
-# DOMAIN-SUFFIX: 95
+# DOMAIN-SUFFIX: 97
 # DOMAIN-KEYWORD: 3
-# TOTAL: 98
+# TOTAL: 100
 
 # 黄果规则
 DOMAIN-SUFFIX,huangguoai.com
@@ -112,3 +112,7 @@ DOMAIN-SUFFIX,pikpak.fans
 DOMAIN-SUFFIX,seyudao.net
 DOMAIN-SUFFIX,onlyfans18.vip
 DOMAIN-SUFFIX,brothersisterstaffing.com
+
+# 91Porn接口封面/流 + TwiXive数据/素材（2026-12-24哨兵对账补）
+DOMAIN-SUFFIX,losers.app
+DOMAIN-SUFFIX,twixive.net
