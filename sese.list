@@ -1,9 +1,9 @@
 # NAME: sese
 # AUTHOR: xhs134
-# UPDATED: 2026-12-23
-# DOMAIN-SUFFIX: 89
+# UPDATED: 2026-12-24
+# DOMAIN-SUFFIX: 95
 # DOMAIN-KEYWORD: 3
-# TOTAL: 92
+# TOTAL: 98
 
 # 黄果规则
 DOMAIN-SUFFIX,huangguoai.com
@@ -35,6 +35,12 @@ DOMAIN-SUFFIX,chigoua.cc
 DOMAIN-SUFFIX,57chigua.co
 DOMAIN-SUFFIX,honeypeach.cc
 DOMAIN-SUFFIX,v2.madou.ws
+DOMAIN-SUFFIX,v2.cdn199.com
+DOMAIN-SUFFIX,v2.kekecdn.net
+DOMAIN-SUFFIX,v2.luchu.org
+DOMAIN-SUFFIX,v2.papapa.biz
+DOMAIN-SUFFIX,v2.xiaoshuo.info
+DOMAIN-SUFFIX,v2.xiaoshuo.la
 DOMAIN-SUFFIX,jinguoduanju.app
 DOMAIN-SUFFIX,mitaoline.com
 DOMAIN-SUFFIX,api.huangju.net
