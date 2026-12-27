@@ -1,0 +1,14 @@
+#!name=PT Cookie 抓取（9站）
+#!desc=憨憨/彩虹岛/观众/UBits/我堡/馒头/红豆饭/家园/CARPT 登录打开任意页面自动抓 Cookie 存入持久化存储；面板看状态，运行 PTCookieView 点通知复制填入 MoviePilot
+#!author=xhs134
+
+[Script]
+PTCookie = type=http-request, pattern=^https://([^/]+\.)?(hhanclub\.net|ptchdbits\.co|audiences\.me|ubits\.club|ourbits\.club|kp\.m-team\.cc|hdfans\.org|hdhome\.org|carpt\.net)/, script-path=https://raw.githubusercontent.com/xhs134/surge/main/scripts/pt-cookie.js, requires-body=false
+PTCookieView = type=generic, script-path=https://raw.githubusercontent.com/xhs134/surge/main/scripts/pt-cookie-view.js
+PTCookiePanel = type=generic, script-path=https://raw.githubusercontent.com/xhs134/surge/main/scripts/pt-panel.js
+
+[Panel]
+PTCookiePanel = title="PT Cookie", content="还没抓到", style=info, script-name=PTCookiePanel, update-interval=3600
+
+[MITM]
+hostname = %APPEND% hhanclub.net, *.hhanclub.net, ptchdbits.co, *.ptchdbits.co, audiences.me, *.audiences.me, ubits.club, *.ubits.club, ourbits.club, *.ourbits.club, kp.m-team.cc, hdfans.org, *.hdfans.org, hdhome.org, *.hdhome.org, carpt.net, *.carpt.net
