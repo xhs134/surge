@@ -4,7 +4,7 @@
 
 [Script]
 OurBitsCookie = type=http-request, pattern=^https://([^/]+\.)?ourbits\.club/, script-path=https://raw.githubusercontent.com/xhs134/surge/main/scripts/ourbits-cookie-v2.js, requires-body=false
-OurBitsCookieView = type=generic, script-path=https://raw.githubusercontent.com/xhs134/surge/main/scripts/ourbits-cookie-view-v2.js
+OurBitsCookieView = type=generic, script-path=https://raw.githubusercontent.com/xhs134/surge/main/scripts/ourbits-cookie-view-v3.js
 
 [MITM]
 hostname = %APPEND% ourbits.club, *.ourbits.club
