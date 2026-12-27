@@ -1,10 +1,14 @@
 #!name=OurBits Cookie 抓取
-#!desc=登录 OurBits（我堡）打开任意页面自动抓取 Cookie 存入持久存储（ourbits_cookie）；手动运行 OurBitsCookieView 在通知里复制，填入 MoviePilot 我堡站点 Cookie
+#!desc=登录 OurBits（我堡）打开任意页面自动抓取 Cookie 存入持久化存储（ourbits_cookie）；面板看状态，运行 OurBitsCookieView 后点通知复制，填入 MoviePilot 我堡站点 Cookie
 #!author=xhs134
 
 [Script]
 OurBitsCookie = type=http-request, pattern=^https://([^/]+\.)?ourbits\.club/, script-path=https://raw.githubusercontent.com/xhs134/surge/main/scripts/ourbits-cookie-v2.js, requires-body=false
 OurBitsCookieView = type=generic, script-path=https://raw.githubusercontent.com/xhs134/surge/main/scripts/ourbits-cookie-view-v3.js
+OurBitsCookiePanel = type=generic, script-path=https://raw.githubusercontent.com/xhs134/surge/main/scripts/ourbits-panel.js
+
+[Panel]
+OurBitsCookiePanel = title="OurBits Cookie", content="还没抓到", style=info, script-name=OurBitsCookiePanel, update-interval=3600
 
 [MITM]
 hostname = %APPEND% ourbits.club, *.ourbits.club
