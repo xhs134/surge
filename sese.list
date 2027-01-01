@@ -1,9 +1,9 @@
 # NAME: sese
 # AUTHOR: xhs134
 # UPDATED: 2027-01-01
-# DOMAIN-SUFFIX: 110
+# DOMAIN-SUFFIX: 111
 # DOMAIN-KEYWORD: 3
-# TOTAL: 113
+# TOTAL: 114
 
 # 黄果规则
 DOMAIN-SUFFIX,huangguoai.com
@@ -131,3 +131,5 @@ DOMAIN-SUFFIX,twixive.net
 DOMAIN-SUFFIX,hiqmu9.top
 # 51Fans新分片父域（2027-01-01哨兵实测）
 DOMAIN-SUFFIX,syjiaotong.mobi
+# 每日大赛/51吃瓜/51Fans新播放列表父域（2027-01-01哨兵实测）
+DOMAIN-SUFFIX,weilaiyunfu.xyz
